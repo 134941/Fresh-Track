@@ -1,0 +1,30 @@
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+.vs/
+.vscode/
+
+# SQLite local database files
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets / local config
+appsettings.Development.local.json
+.env
+.env.local
+
+# Node / Vue frontend
+node_modules/
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
